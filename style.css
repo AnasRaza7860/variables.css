@@ -1,0 +1,11 @@
+.anas{
+    display: flex;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: var(--Anas-color);
+    margin-right: 10px;
+    border: 1px solid white;
+    box-shadow: 4px 4px 5px;
+}
